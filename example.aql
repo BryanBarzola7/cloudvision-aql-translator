@@ -1,0 +1,4 @@
+let ports = `analytics:/Devices/*/versioned-data/counts/operStatus`{"intfOperUp","intfOperDown"}
+let traffic = `analytics:/Devices/*/versioned-data/interfaces/data/*/rates`[15m]
+`device/lab-leaf-01:/interfaces/*/counters`{"inErrors","outDiscards"}[5]
+`device/lab-leaf-02:/lldp/neighbors/*`
